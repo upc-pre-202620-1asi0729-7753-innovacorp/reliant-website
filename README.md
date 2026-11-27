@@ -143,7 +143,7 @@ Every page footer links to:
 |------|------|
 | Navarro Aldoradin, Carolina Celeste | u20241b962 |
 | Rivera Aguilar, Scarlet Josefina | u20241f577 |
-| Fernandez Seer, Mario Alonso | u202317807 |
+
 
 ## Course context
 
