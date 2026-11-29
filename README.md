@@ -29,9 +29,17 @@ team's GitHub organization: [`reliant-platform`](https://github.com/upc-pre-2026
 | About us | About the Product and About the Team videos, mission, vision and values. |
 | Contact | Call to action, e-mail and footer with social links and legal pages. |
 
+
+
+
 ### About videos
 
-The About the Product / About the Team sections embed YouTube videos. Paste the video IDs in `assets/js/script.js`:
+The About the Product / About the Team sections embed YouTube videos directly in `index.html` using YouTube iframe players.
+
+Current videos (Sprint 4):
+- About the Product: https://youtu.be/xk6UJVq7UQw
+- About the Team: https://youtu.be/y-ZW3xxG48w
+
 
 ```js
 var ABOUT_VIDEOS = {
@@ -143,9 +151,9 @@ Every page footer links to:
 |------|------|
 | Navarro Aldoradin, Carolina Celeste | u20241b962 |
 | Rivera Aguilar, Scarlet Josefina | u20241f577 |
-| Fernandez Seer, Mario Alonso | u202317807 |
+
 
 ## Course context
 
 - Course: 1ASI0729 Desarrollo de Aplicaciones Open Source — UPC
-- Deliverables: AV1 (Sprint Review — Semana 4) first version; TB1 (2.0.0) i18n; AV2 (3.0.0) redesign, plans, About videos and web application links.
+- Deliverables: AV1 (Sprint Review — Semana 4) first version; TB1 (2.0.0) i18n; AV2 (3.0.0) redesign, plans, About videos and web application links; Sprint 4 (4.0.0) updated About the Product and About the Team videos.
