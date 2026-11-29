@@ -3,6 +3,12 @@
 All notable changes to the Reliant Landing Page are documented here.
 Versioning follows [Semantic Versioning 2.0.0](https://semver.org/).
 
+## [4.0.0] - 2026-11-29 - Sprint 4
+
+### Changed
+- Updated About the Product video with the Sprint 4 version.
+- Updated About the Team video with the Sprint 4 version.
+
 ## [3.0.0] - 2026-11-13 - AV2 (Semana 12)
 
 ### Added
